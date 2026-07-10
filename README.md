@@ -1,4 +1,4 @@
-## Hi there 👋
+Software Engineer | Full-Stack Developer
 
 <!--
 **Mwihaki112/Mwihaki112** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
